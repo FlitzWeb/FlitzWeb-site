@@ -578,7 +578,9 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .page-hero__actions { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
 .section--flush { padding-top: 0; }
 
-.prose { max-width: 68ch; }
+/* Reading measure. Figtree's "0" is wide (1ch ≈ 1.44 average letters), so
+   50ch lands on about 72 characters a line. */
+.prose { max-width: 50ch; }
 .prose > * + * { margin-top: 16px; }
 .prose h2 { margin-top: clamp(48px, 6vw, 72px); font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem); }
 .prose > h2:first-child { margin-top: 0; }
@@ -609,7 +611,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .faq summary::after { content: "+"; flex: none; font-size: 1.5rem; line-height: 1; color: var(--blue-lt); transition: transform 0.2s var(--ease); }
 .faq summary:hover { color: var(--blue-lt); }
 .faq details[open] summary::after { transform: rotate(45deg); }
-.faq details p { padding-bottom: 20px; color: var(--ink-dim); text-wrap: pretty; }
+.faq details p { max-width: 50ch; padding-bottom: 20px; color: var(--ink-dim); text-wrap: pretty; }
 .faq details a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
 .contact__maps { margin-top: 24px; }
 .head .lede a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
