@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title data-en="Pricing: a website from €250 | FlitzWeb">Prijzen: website laten maken vanaf €250 | FlitzWeb</title>
-  <meta name="description" content="Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 voor onze eerste drie klanten. Onderhoud €30 per maand, eerste maand gratis." data-en-content="What a website from FlitzWeb costs: €500 one-time, now €250 for our first three clients. Maintenance €30 a month, first month free." />
+  <meta name="description" content="Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 als introductieprijs. Onderhoud €30 per maand, eerste maand gratis." data-en-content="What a website from FlitzWeb costs: €500 one-time, now €250 as an introductory price. Maintenance €30 a month, first month free." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="theme-color" content="#060913" />
   <link rel="canonical" href="https://flitzweb.nl/prijzen/" />
@@ -13,7 +13,7 @@
   <meta property="og:site_name" content="FlitzWeb" />
   <meta property="og:url" content="https://flitzweb.nl/prijzen/" />
   <meta property="og:title" content="Prijzen: website laten maken vanaf €250 | FlitzWeb" />
-  <meta property="og:description" content="Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 voor onze eerste drie klanten. Onderhoud €30 per maand, eerste maand gratis." />
+  <meta property="og:description" content="Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 als introductieprijs. Onderhoud €30 per maand, eerste maand gratis." />
   <meta property="og:image" content="https://flitzweb.nl/assets/og-flitzweb.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -28,7 +28,7 @@
       "@id": "https://flitzweb.nl/prijzen/#webpage",
       "url": "https://flitzweb.nl/prijzen/",
       "name": "Prijzen: website laten maken vanaf €250 | FlitzWeb",
-      "description": "Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 voor onze eerste drie klanten. Onderhoud €30 per maand, eerste maand gratis.",
+      "description": "Wat een website bij FlitzWeb kost: €500 eenmalig, nu €250 als introductieprijs. Onderhoud €30 per maand, eerste maand gratis.",
       "inLanguage": "nl-NL",
       "isPartOf": {
         "@id": "https://flitzweb.nl/#website"
@@ -61,9 +61,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/site.css" />
 </head>
 <body>
@@ -131,7 +129,7 @@
           </div>
           <div class="price__rows">
             <div>
-              <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong><span data-en="2 of 3 spots left">nog 2 van 3 plekken</span></p>
+              <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong></p>
               <p class="price__amount"><s><span class="sr-only" data-en="Normally ">Normaal </span>€500</s><strong><span class="sr-only" data-en="now ">nu </span>€250</strong><span data-en="one-time">eenmalig</span></p>
               <h3 data-en="Your complete website">Je complete website</h3>
               <ul class="checks">
@@ -139,7 +137,7 @@
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span data-en="Works well on phone, tablet and laptop">Werkt goed op telefoon, tablet en laptop</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span data-en="Found on Google">Vindbaar in Google</span></li>
               </ul>
-              <p class="price__note" data-en="For our first three clients. After that the price is €500.">Voor onze eerste drie klanten. Daarna is de prijs €500.</p>
+              <p class="price__note" data-en="This price applies for now. Later it will be €500.">Deze prijs geldt voor nu. Later wordt het €500.</p>
             </div>
             <div>
               <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong><span data-en="first month free">eerste maand gratis</span></p>
@@ -188,7 +186,7 @@
         <div class="faq">
           <details>
             <summary data-en="Why is it €250 right now?">Waarom kost het nu €250?</summary>
-            <p data-en="FlitzWeb is a new studio. So for our first three clients we charge €250 instead of €500. After that the price is €500.">FlitzWeb is een nieuwe studio. Voor onze eerste drie klanten rekenen we daarom €250 in plaats van €500. Daarna is de prijs €500.</p>
+            <p data-en="FlitzWeb is a new studio. So for now we charge €250 instead of €500. The price goes up later.">FlitzWeb is een nieuwe studio. Daarom rekenen we voorlopig €250 in plaats van €500. Later gaat de prijs omhoog.</p>
           </details>
           <details>
             <summary data-en="Do I pay by the hour?">Betaal ik per uur?</summary>
@@ -227,11 +225,13 @@
         <ul>
           <li><a href="/website-restaurant/" data-en="Restaurants and takeaways">Restaurants en afhaal</a></li>
           <li><a href="/website-rijschool/" data-en="Driving schools">Rijscholen</a></li>
+          <li><a href="/website-winkel/" data-en="Shops and jewellers">Winkels en juweliers</a></li>
         </ul>
       </div>
       <div>
         <p class="sitenav__title" data-en="Work">Werk</p>
         <ul>
+          <li><a href="/werk/maras-juwelier-eindhoven/">Maraş Juwelier</a></li>
           <li><a href="/werk/hakiki-doner-eindhoven/">Hakiki Döner</a></li>
           <li><a href="/werk/rijschool-veilig-eindhoven/">Rijschool Veilig</a></li>
         </ul>

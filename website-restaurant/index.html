@@ -78,9 +78,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/site.css" />
 </head>
 <body>
@@ -189,7 +187,7 @@
           <h2 data-en="For a restaurant">Voor een restaurant</h2>
           <p data-en="With a restaurant, people often choose on atmosphere and menu first. Then good photos of your place and your dishes count, a menu you can read without zooming in, and a clear way to call or book.">Bij een restaurant kiezen mensen vaak eerst op sfeer en menu. Dan tellen goede foto's van je zaak en je gerechten, een menu dat je zonder inzoomen kunt lezen, en een duidelijke manier om te bellen of te reserveren.</p>
           <h2 data-en="What it costs">Wat het kost</h2>
-          <p data-en="A website costs €500 one-time. For our first three clients it's €250 right now. Maintenance is €30 a month, and the first month is free. It's all on the <a href=&quot;/prijzen/&quot;>pricing page</a>.">Een website kost €500 eenmalig. Voor onze eerste drie klanten is dat nu €250. Onderhoud kost €30 per maand, de eerste maand is gratis. Alles staat op de <a href="/prijzen/">prijzenpagina</a>.</p>
+          <p data-en="A website costs €500 one-time, but for now we charge €250. Maintenance is €30 a month, and the first month is free. It's all on the <a href=&quot;/prijzen/&quot;>pricing page</a>.">Een website kost €500 eenmalig, maar voorlopig rekenen we €250. Onderhoud kost €30 per maand, de eerste maand is gratis. Alles staat op de <a href="/prijzen/">prijzenpagina</a>.</p>
         </div>
       </div>
     </section>
@@ -198,7 +196,10 @@
         <article class="case">
           <div class="case__shot">
             <div class="case__bar">hakiki.nl</div>
-            <img src="/assets/work/hakiki-doner.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Hakiki Döner: lichte site met de kop 'De echte döner van Woensel' en een rode belknop" data-en-alt="Hakiki Döner homepage: a light site with the heading 'De echte döner van Woensel' and a red call button" />
+            <picture>
+              <source type="image/webp" srcset="/assets/work/hakiki-doner-800.webp 800w, /assets/work/hakiki-doner-1600.webp 1600w" sizes="(min-width: 860px) min(640px, 56vw), 92vw" />
+              <img src="/assets/work/hakiki-doner.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Hakiki Döner: lichte site met de kop 'De echte döner van Woensel' en een rode belknop" data-en-alt="Hakiki Döner homepage: a light site with the heading 'De echte döner van Woensel' and a red call button" />
+            </picture>
           </div>
           <div class="case__body">
             <h3>Hakiki Döner</h3>
@@ -262,7 +263,7 @@
           </details>
           <details>
             <summary data-en="What does it cost?">Wat kost het?</summary>
-            <p data-en="€500 one-time, now €250 for our first three clients. Maintenance is €30 a month, and the first month is free. It's all on the <a href=&quot;/prijzen/&quot;>pricing page</a>.">€500 eenmalig, nu €250 voor onze eerste drie klanten. Onderhoud kost €30 per maand, de eerste maand is gratis. Alles staat op de <a href="/prijzen/">prijzenpagina</a>.</p>
+            <p data-en="€500 one-time, now €250 as an introductory price. Maintenance is €30 a month, and the first month is free. It's all on the <a href=&quot;/prijzen/&quot;>pricing page</a>.">€500 eenmalig, nu €250 als introductieprijs. Onderhoud kost €30 per maand, de eerste maand is gratis. Alles staat op de <a href="/prijzen/">prijzenpagina</a>.</p>
           </details>
         </div>
       </div>
@@ -289,11 +290,13 @@
         <ul>
           <li><a href="/website-restaurant/" data-en="Restaurants and takeaways">Restaurants en afhaal</a></li>
           <li><a href="/website-rijschool/" data-en="Driving schools">Rijscholen</a></li>
+          <li><a href="/website-winkel/" data-en="Shops and jewellers">Winkels en juweliers</a></li>
         </ul>
       </div>
       <div>
         <p class="sitenav__title" data-en="Work">Werk</p>
         <ul>
+          <li><a href="/werk/maras-juwelier-eindhoven/">Maraş Juwelier</a></li>
           <li><a href="/werk/hakiki-doner-eindhoven/">Hakiki Döner</a></li>
           <li><a href="/werk/rijschool-veilig-eindhoven/">Rijschool Veilig</a></li>
         </ul>

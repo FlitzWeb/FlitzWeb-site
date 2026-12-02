@@ -102,9 +102,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/assets/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="site.css" />
 </head>
 <body>
@@ -215,13 +213,78 @@
       <div class="wrap">
         <div class="head">
           <h2 data-en="Real work, live and fast.">Echt werk, live en snel.</h2>
-          <p class="lede" data-en="Two sites that are online right now. Click through and see for yourself, on your phone or your laptop.">Twee sites die nu online staan. Klik door en bekijk ze zelf, op je telefoon of op je laptop.</p>
+          <p class="lede" data-en="Three sites that are online right now. Click through and see for yourself, on your phone or your laptop.">Drie sites die nu online staan. Klik door en bekijk ze zelf, op je telefoon of op je laptop.</p>
         </div>
 
         <article class="case">
           <div class="case__shot">
+            <div class="case__bar">marasjuwelier.com</div>
+            <picture>
+              <source type="image/webp" srcset="assets/work/maras-juwelier-800.webp 800w, assets/work/maras-juwelier-1600.webp 1600w" sizes="(min-width: 860px) min(640px, 56vw), 92vw" />
+              <img src="assets/work/maras-juwelier.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Maraş Juwelier: zwarte site met een grote gouden MARAŞ, de kop 'Goud- en zilverjuwelier in Eindhoven' en gouden sieraden" data-en-alt="Maraş Juwelier homepage: a black site with a large gold MARAŞ, the heading 'Goud- en zilverjuwelier in Eindhoven' and gold jewellery" />
+            </picture>
+          </div>
+          <div class="case__body">
+            <h3>Maraş Juwelier</h3>
+            <p data-en="A gold and silver jeweller in Eindhoven that only had Facebook. Now one site tells everyone what they do: 22-carat rings and bracelets by their own goldsmith, also made to measure, buying and selling gold and silver, and repairing jewellery and watches. Black and gold, as the shop wanted, with a large MARAŞ in the lettering of their jewellery boxes.">Een goud- en zilverjuwelier in Eindhoven die alleen Facebook had. Nu leest iedereen op één site wat ze doen: ringen en armbanden van 22 karaat van hun eigen goudsmid, ook op maat, in- en verkoop van goud en zilver, en reparatie van sieraden en horloges. Zwart en goud, zoals de zaak het wilde, met een grote MARAŞ in de letters van hun sieradendoosjes.</p>
+            <ul class="tags">
+              <li data-en="Website">Website</li>
+              <li data-en="New pieces via Instagram">Nieuwe stukken via Instagram</li>
+              <li data-en="Domain and hosting">Domein en hosting</li>
+            </ul>
+            <!-- Klantquote: nog geen. Komt er een Google-review of testimonial van Maraş (met toestemming),
+                 zet hier een <figure class="quote"> zoals bij Rijschool Veilig: blockquote + figcaption, beide
+                 met data-en. De .stars alleen bij een echte Google-review. -->
+            <div class="case__links">
+              <a class="arrow-link" href="/werk/maras-juwelier-eindhoven/">
+                <span data-en="Read how we built it">Lees hoe we het bouwden</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="arrow-link" href="https://marasjuwelier.com" target="_blank" rel="noopener">
+                <span data-en="View the live site">Bekijk de live site</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case case--flip">
+          <div class="case__shot">
+            <div class="case__bar">hakiki.nl</div>
+            <picture>
+              <source type="image/webp" srcset="assets/work/hakiki-doner-800.webp 800w, assets/work/hakiki-doner-1600.webp 1600w" sizes="(min-width: 860px) min(640px, 56vw), 92vw" />
+              <img src="assets/work/hakiki-doner.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Hakiki Döner: lichte site met de kop 'De echte döner van Woensel' en een rode belknop" data-en-alt="Hakiki Döner homepage: a light site with the heading 'De echte döner van Woensel' and a red call button" />
+            </picture>
+          </div>
+          <div class="case__body">
+            <h3>Hakiki Döner</h3>
+            <p data-en="A fast site for ‘the real döner of Woensel’. One big button lets customers call and pick up directly, with no platform commission. We measure every call and route click, without cookies.">Een snelle site voor ‘de echte döner van Woensel’. Eén grote knop laat klanten rechtstreeks bellen en afhalen, zonder platformcommissie. Elke klik op bellen en route meten we, zonder cookies.</p>
+            <ul class="tags">
+              <li data-en="Website">Website</li>
+              <li data-en="Direct orders">Direct bestellen</li>
+              <li data-en="Menu online">Menu online</li>
+              <li data-en="Found on Google">Vindbaar in Google</li>
+            </ul>
+            <div class="case__links">
+              <a class="arrow-link" href="/werk/hakiki-doner-eindhoven/">
+                <span data-en="Read how we built it">Lees hoe we het bouwden</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+              <a class="arrow-link" href="https://hakiki.nl" target="_blank" rel="noopener">
+                <span data-en="View the live site">Bekijk de live site</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case__shot">
             <div class="case__bar">rijschoolveilig.com</div>
-            <img src="assets/work/rijschool-veilig.jpg" width="1600" height="1000" alt="Homepage van Rijschool Veilig: donkere site met de kop 'Rijles in Eindhoven' en een knop om een gratis proefles te plannen" data-en-alt="Rijschool Veilig homepage: a dark site with the heading 'Rijles in Eindhoven' and a button to book a free trial lesson" />
+            <picture>
+              <source type="image/webp" srcset="assets/work/rijschool-veilig-800.webp 800w, assets/work/rijschool-veilig-1600.webp 1600w" sizes="(min-width: 860px) min(640px, 56vw), 92vw" />
+              <img src="assets/work/rijschool-veilig.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Rijschool Veilig: donkere site met de kop 'Rijles in Eindhoven' en een knop om een gratis proefles te plannen" data-en-alt="Rijschool Veilig homepage: a dark site with the heading 'Rijles in Eindhoven' and a button to book a free trial lesson" />
+            </picture>
           </div>
           <div class="case__body">
             <h3>Rijschool Veilig</h3>
@@ -249,33 +312,6 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </a>
               <a class="arrow-link" href="https://rijschoolveilig.com" target="_blank" rel="noopener">
-                <span data-en="View the live site">Bekijk de live site</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <article class="case case--flip">
-          <div class="case__shot">
-            <div class="case__bar">hakiki.nl</div>
-            <img src="assets/work/hakiki-doner.jpg" width="1600" height="1000" loading="lazy" alt="Homepage van Hakiki Döner: lichte site met de kop 'De echte döner van Woensel' en een rode belknop" data-en-alt="Hakiki Döner homepage: a light site with the heading 'De echte döner van Woensel' and a red call button" />
-          </div>
-          <div class="case__body">
-            <h3>Hakiki Döner</h3>
-            <p data-en="A fast site for ‘the real döner of Woensel’. One big button lets customers call and pick up directly, with no platform commission. We measure every call and route click, without cookies.">Een snelle site voor ‘de echte döner van Woensel’. Eén grote knop laat klanten rechtstreeks bellen en afhalen, zonder platformcommissie. Elke klik op bellen en route meten we, zonder cookies.</p>
-            <ul class="tags">
-              <li data-en="Website">Website</li>
-              <li data-en="Direct orders">Direct bestellen</li>
-              <li data-en="Menu online">Menu online</li>
-              <li data-en="Found on Google">Vindbaar in Google</li>
-            </ul>
-            <div class="case__links">
-              <a class="arrow-link" href="/werk/hakiki-doner-eindhoven/">
-                <span data-en="Read how we built it">Lees hoe we het bouwden</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-              </a>
-              <a class="arrow-link" href="https://hakiki.nl" target="_blank" rel="noopener">
                 <span data-en="View the live site">Bekijk de live site</span>
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
               </a>
@@ -366,7 +402,7 @@
           </div>
           <div class="price__rows">
             <div>
-              <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong><span data-en="2 of 3 spots left">nog 2 van 3 plekken</span></p>
+              <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong></p>
               <p class="price__amount"><s><span class="sr-only" data-en="Normally ">Normaal </span>€500</s><strong><span class="sr-only" data-en="now ">nu </span>€250</strong><span data-en="one-time">eenmalig</span></p>
               <h3 data-en="Your complete website">Je complete website</h3>
               <ul class="checks">
@@ -374,7 +410,7 @@
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span data-en="Works well on phone, tablet and laptop">Werkt goed op telefoon, tablet en laptop</span></li>
                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg><span data-en="Found on Google">Vindbaar in Google</span></li>
               </ul>
-              <p class="price__note" data-en="For our first three clients. After that the price is €500.">Voor onze eerste drie klanten. Daarna is de prijs €500.</p>
+              <p class="price__note" data-en="This price applies for now. Later it will be €500.">Deze prijs geldt voor nu. Later wordt het €500.</p>
             </div>
             <div>
               <p class="price__tag"><strong data-en="Introductory price">Introductieprijs</strong><span data-en="first month free">eerste maand gratis</span></p>
@@ -430,13 +466,13 @@
 
           <div class="field">
             <label for="bf-name" data-en="Name">Naam</label>
-            <input id="bf-name" name="name" type="text" autocomplete="name" required placeholder="Jan Jansen" data-en-ph="Jane Doe" />
-            <span class="field__err" data-err></span>
+            <input id="bf-name" name="name" type="text" autocomplete="name" required aria-describedby="bf-name-err" placeholder="Jan Jansen" data-en-ph="Jane Doe" />
+            <span class="field__err" id="bf-name-err" data-err></span>
           </div>
           <div class="field">
             <label for="bf-email" data-en="Email">E-mail</label>
-            <input id="bf-email" name="email" type="email" autocomplete="email" required placeholder="jan@bedrijf.nl" data-en-ph="jane@company.com" />
-            <span class="field__err" data-err></span>
+            <input id="bf-email" name="email" type="email" autocomplete="email" required aria-describedby="bf-email-err" placeholder="jan@bedrijf.nl" data-en-ph="jane@company.com" />
+            <span class="field__err" id="bf-email-err" data-err></span>
           </div>
           <div class="field field--full">
             <label for="bf-company"><span data-en="Company">Bedrijf</span> <span class="opt" data-en="(optional)">(optioneel)</span></label>
@@ -450,6 +486,7 @@
           <fieldset class="field field--full">
             <legend><span data-en="Pick a time">Kies een tijd</span> <span class="tz" data-tz></span></legend>
             <div class="slots" data-slots role="group" aria-label="Kies een tijd" data-en-aria="Pick a time"></div>
+            <p class="sr-only" aria-live="polite" data-slots-live></p>
           </fieldset>
 
           <div class="field field--full">
@@ -457,7 +494,7 @@
             <textarea id="bf-msg" name="message" rows="3" placeholder="Een zin of twee over je zaak en wat je zoekt." data-en-ph="A sentence or two about your business and what you're looking for."></textarea>
           </div>
 
-          <p class="form__error" data-error hidden></p>
+          <p class="form__error" role="alert" data-error hidden></p>
 
           <button class="btn btn--blue btn--block" type="submit">
             <span data-en="Book my call">Plan mijn gesprek</span>
@@ -469,7 +506,7 @@
             <span class="tick" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
             </span>
-            <h3 data-en="You're on the calendar">Je staat in de agenda</h3>
+            <h3 tabindex="-1" data-success-title data-en="You're on the calendar">Je staat in de agenda</h3>
             <p data-success-msg></p>
             <button type="button" class="btn btn--ghost" data-reset data-en="Pick another time">Kies een ander moment</button>
           </div>
@@ -487,11 +524,13 @@
         <ul>
           <li><a href="/website-restaurant/" data-en="Restaurants and takeaways">Restaurants en afhaal</a></li>
           <li><a href="/website-rijschool/" data-en="Driving schools">Rijscholen</a></li>
+          <li><a href="/website-winkel/" data-en="Shops and jewellers">Winkels en juweliers</a></li>
         </ul>
       </div>
       <div>
         <p class="sitenav__title" data-en="Work">Werk</p>
         <ul>
+          <li><a href="/werk/maras-juwelier-eindhoven/">Maraş Juwelier</a></li>
           <li><a href="/werk/hakiki-doner-eindhoven/">Hakiki Döner</a></li>
           <li><a href="/werk/rijschool-veilig-eindhoven/">Rijschool Veilig</a></li>
         </ul>
