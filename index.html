@@ -462,13 +462,13 @@
 
           <div class="field">
             <label for="bf-name" data-en="Name">Naam</label>
-            <input id="bf-name" name="name" type="text" autocomplete="name" required placeholder="Jan Jansen" data-en-ph="Jane Doe" />
-            <span class="field__err" data-err></span>
+            <input id="bf-name" name="name" type="text" autocomplete="name" required aria-describedby="bf-name-err" placeholder="Jan Jansen" data-en-ph="Jane Doe" />
+            <span class="field__err" id="bf-name-err" data-err></span>
           </div>
           <div class="field">
             <label for="bf-email" data-en="Email">E-mail</label>
-            <input id="bf-email" name="email" type="email" autocomplete="email" required placeholder="jan@bedrijf.nl" data-en-ph="jane@company.com" />
-            <span class="field__err" data-err></span>
+            <input id="bf-email" name="email" type="email" autocomplete="email" required aria-describedby="bf-email-err" placeholder="jan@bedrijf.nl" data-en-ph="jane@company.com" />
+            <span class="field__err" id="bf-email-err" data-err></span>
           </div>
           <div class="field field--full">
             <label for="bf-company"><span data-en="Company">Bedrijf</span> <span class="opt" data-en="(optional)">(optioneel)</span></label>
@@ -482,6 +482,7 @@
           <fieldset class="field field--full">
             <legend><span data-en="Pick a time">Kies een tijd</span> <span class="tz" data-tz></span></legend>
             <div class="slots" data-slots role="group" aria-label="Kies een tijd" data-en-aria="Pick a time"></div>
+            <p class="sr-only" aria-live="polite" data-slots-live></p>
           </fieldset>
 
           <div class="field field--full">
@@ -489,7 +490,7 @@
             <textarea id="bf-msg" name="message" rows="3" placeholder="Een zin of twee over je zaak en wat je zoekt." data-en-ph="A sentence or two about your business and what you're looking for."></textarea>
           </div>
 
-          <p class="form__error" data-error hidden></p>
+          <p class="form__error" role="alert" data-error hidden></p>
 
           <button class="btn btn--blue btn--block" type="submit">
             <span data-en="Book my call">Plan mijn gesprek</span>
@@ -501,7 +502,7 @@
             <span class="tick" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
             </span>
-            <h3 data-en="You're on the calendar">Je staat in de agenda</h3>
+            <h3 tabindex="-1" data-success-title data-en="You're on the calendar">Je staat in de agenda</h3>
             <p data-success-msg></p>
             <button type="button" class="btn btn--ghost" data-reset data-en="Pick another time">Kies een ander moment</button>
           </div>

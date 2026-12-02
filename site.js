@@ -156,6 +156,10 @@
     p.className = "slots__msg" + (isError ? " slots__msg--error" : "");
     setMsg(p, key);
     wrap.appendChild(p);
+    // Screen readers hear "no times" and load errors through the polite live
+    // region next to the slots; the loading note stays silent.
+    const live = wrap.parentElement && $("[data-slots-live]", wrap.parentElement);
+    if (live && key !== "loading") setMsg(live, key);
   }
 
   async function loadSlots(form) {
@@ -168,6 +172,8 @@
     const requestedKey = state.day.key;
     state.time = null;
     slotWrap.innerHTML = "";
+    const live = slotWrap.parentElement && $("[data-slots-live]", slotWrap.parentElement);
+    if (live) setMsg(live, "");
     message(slotWrap, "loading");
     if (submitBtn) submitBtn.disabled = true;
 
@@ -268,7 +274,14 @@
 
   function handleSubmit(form) {
     const errorEl = $("[data-error]", form);
-    const showError = (key) => { if (errorEl) { setMsg(errorEl, key); errorEl.hidden = false; } };
+    // role="alert" speaks when the text changes, so empty it first and fill it
+    // on the next frame: a repeat of the same error is announced again too.
+    const showError = (key) => {
+      if (!errorEl) return;
+      errorEl.hidden = false;
+      setMsg(errorEl, "");
+      requestAnimationFrame(() => setMsg(errorEl, key));
+    };
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
@@ -317,6 +330,8 @@
         const msg = $("[data-success-msg]", form);
         if (msg) msg.textContent = STR[lang].success(hi, when);
         if (success) success.hidden = false;
+        const title = $("[data-success-title]", form);
+        if (title) title.focus();
         if (window.track) window.track("booking_success", { type: payload.type });
       } catch (err) {
         showError("submitError");
@@ -331,7 +346,7 @@
         const success = $("[data-success]", form);
         if (success) success.hidden = true;
         if (errorEl) errorEl.hidden = true;
-        $$(".is-invalid", form).forEach((el) => el.classList.remove("is-invalid"));
+        $$(".is-invalid", form).forEach((el) => { el.classList.remove("is-invalid"); el.setAttribute("aria-invalid", "false"); });
         if (form.__booking) {
           const dayWrap = form.__booking.dayWrap;
           $$("button", dayWrap).forEach((b, i) => b.setAttribute("aria-pressed", String(i === 0)));
