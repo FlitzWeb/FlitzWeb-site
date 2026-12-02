@@ -40,6 +40,14 @@
   /* Text */
   --ink: #f5f8fc;
   --ink-dim: #a3aec4;
+  --on-blue: #fff;      /* text and pills on the voltage-blue surfaces */
+  --danger: #ffa3a3;    /* form and booking errors, about 10:1 on the dark background */
+
+  /* Form controls */
+  --field: #0a1020;
+
+  /* Elevation under the case screenshots and the film */
+  --shadow-shot: 0 40px 80px -40px rgba(47, 91, 255, 0.35);
 
   /* Glow horizon */
   --glow-rim: #ffffff;
@@ -121,7 +129,7 @@ h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.0
 .btn--light:hover { background: #fff; }
 .btn--ghost { border-color: var(--line-strong); background: rgba(255, 255, 255, 0.04); }
 .btn--ghost:hover { background: rgba(255, 255, 255, 0.1); }
-.btn--blue { background: var(--blue); color: #fff; }
+.btn--blue { background: var(--blue); color: var(--on-blue); }
 .btn--blue:hover { background: #4a70ff; }
 .btn--block { width: 100%; }
 .btn[disabled] { opacity: 0.55; cursor: not-allowed; }
@@ -345,7 +353,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .film {
   position: relative; border-radius: 16px; overflow: hidden;
   border: 1px solid var(--line-strong); background: var(--bg);
-  box-shadow: 0 40px 80px -40px rgba(47, 91, 255, 0.35);
+  box-shadow: var(--shadow-shot);
 }
 .film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; cursor: pointer; }
 .film__controls { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 8px; }
@@ -382,7 +390,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   border-radius: 16px; overflow: hidden;
   border: 1px solid var(--line-strong);
   background: var(--surface);
-  box-shadow: 0 40px 80px -40px rgba(47, 91, 255, 0.35);
+  box-shadow: var(--shadow-shot);
 }
 .case__bar {
   display: flex; align-items: center; gap: 8px;
@@ -451,7 +459,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 
 /* ---------- Prijzen ---------- */
 .price {
-  background: var(--blue); color: #fff;
+  background: var(--blue); color: var(--on-blue);
   border-radius: clamp(20px, 3vw, 32px);
   padding: clamp(28px, 6vw, 80px);
   display: grid; gap: clamp(40px, 6vw, 80px);
@@ -461,10 +469,10 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 }
 .price__intro p { margin-top: 20px; max-width: 40ch; font-size: 1.125rem; text-wrap: pretty; }
 .price__intro .btn { margin-top: 32px; }
-.price__intro .cta-alt { margin-top: 14px; font-size: 0.9375rem; color: #fff; }
-.price__intro .cta-alt a { color: #fff; text-decoration-color: rgba(255, 255, 255, 0.6); }
+.price__intro .cta-alt { margin-top: 14px; font-size: 0.9375rem; color: var(--on-blue); }
+.price__intro .cta-alt a { color: var(--on-blue); text-decoration-color: rgba(255, 255, 255, 0.6); }
 /* On the blue card the link is white (the light-blue link colour would vanish) */
-.price__more { margin-top: 24px; color: #fff; }
+.price__more { margin-top: 24px; color: var(--on-blue); }
 .price__rows > div + div { margin-top: 36px; padding-top: 36px; border-top: 1px solid rgba(255, 255, 255, 0.35); }
 .price__amount { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; }
 .price__amount strong {
@@ -478,7 +486,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 }
 .price__tag strong {
   padding: 6px 13px; border-radius: 999px;
-  background: #fff; color: var(--blue); font-weight: 700;
+  background: var(--on-blue); color: var(--blue); font-weight: 700;
 }
 .price__amount s {
   font-size: clamp(1.5rem, 1rem + 2vw, 2.25rem); font-weight: 700; letter-spacing: -0.02em;
@@ -488,7 +496,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .checks { margin-top: 16px; display: grid; gap: 8px; }
 .checks li { display: flex; gap: 10px; align-items: flex-start; font-weight: 500; }
 .checks svg { width: 20px; height: 20px; flex: none; margin-top: 4px; }
-.price__note { margin-top: 28px; font-size: 0.9375rem; font-weight: 500; }
+.price__note { margin-top: 28px; font-size: 0.9375rem; font-weight: 500; text-wrap: pretty; }
 
 /* ---------- Contact ---------- */
 .contact { display: grid; gap: clamp(40px, 6vw, 80px); }
@@ -520,20 +528,20 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .field legend { margin-bottom: 8px; }
 .field .opt, .field .tz { font-weight: 400; color: var(--ink-dim); }
 .field input, .field textarea {
-  width: 100%; background: #0a1020; border: 1px solid var(--line-strong); border-radius: 12px;
+  width: 100%; background: var(--field); border: 1px solid var(--line-strong); border-radius: 12px;
   padding: 13px 14px; transition: border-color 0.2s, box-shadow 0.2s;
 }
 .field textarea { resize: vertical; min-height: 96px; }
 .field input::placeholder, .field textarea::placeholder { color: #8490a8; }
 .field input:focus, .field textarea:focus { outline: none; border-color: var(--blue-lt); box-shadow: 0 0 0 3px rgba(124, 155, 255, 0.25); }
 .field input.is-invalid { border-color: #ff8a8a; }
-.field__err { font-size: 0.8125rem; color: #ffa3a3; min-height: 1em; }
+.field__err { font-size: 0.8125rem; color: var(--danger); min-height: 1em; }
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
 .daypick { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .daypick button {
   display: grid; justify-items: center; gap: 2px; padding: 10px 4px;
-  background: #0a1020; border: 1px solid var(--line-strong); border-radius: 12px;
+  background: var(--field); border: 1px solid var(--line-strong); border-radius: 12px;
   transition: background-color 0.2s, border-color 0.2s;
 }
 .dp__dow, .dp__mon { font-size: 0.75rem; color: var(--ink-dim); text-transform: lowercase; }
@@ -541,15 +549,15 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .slots { display: flex; flex-wrap: wrap; gap: 8px; min-height: 46px; align-items: center; }
 .slots button {
   padding: 10px 16px; font-weight: 600; font-size: 0.9375rem;
-  background: #0a1020; border: 1px solid var(--line-strong); border-radius: 999px;
+  background: var(--field); border: 1px solid var(--line-strong); border-radius: 999px;
   transition: background-color 0.2s, border-color 0.2s;
 }
 .daypick button:hover, .slots button:hover { border-color: var(--blue-lt); }
 .daypick button[aria-pressed="true"], .slots button[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); }
-.daypick button[aria-pressed="true"] .dp__dow, .daypick button[aria-pressed="true"] .dp__mon { color: #fff; }
+.daypick button[aria-pressed="true"] .dp__dow, .daypick button[aria-pressed="true"] .dp__mon { color: var(--on-blue); }
 .slots__msg { font-size: 0.9375rem; color: var(--ink-dim); }
-.slots__msg--error { color: #ffa3a3; }
-.form__error { font-size: 0.9375rem; color: #ffa3a3; }
+.slots__msg--error { color: var(--danger); }
+.form__error { font-size: 0.9375rem; color: var(--danger); }
 .form__fine { font-size: 0.875rem; color: var(--ink-dim); text-align: center; }
 .form__success {
   position: absolute; inset: 0; border-radius: inherit; background: var(--surface);
