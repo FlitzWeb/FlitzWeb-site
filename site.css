@@ -611,7 +611,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   margin-top: clamp(28px, 4vw, 48px); padding-top: 24px; border-top: 1px solid var(--line);
 }
 .casefacts dt { font-size: 0.875rem; color: var(--ink-dim); }
-.casefacts dd { margin: 2px 0 0; font-weight: 600; }
+.casefacts dd { margin: 2px 0 0; font-weight: 600; text-wrap: pretty; }
 .casefacts a { color: var(--blue-lt); }
 
 .faq { max-width: 68ch; border-bottom: 1px solid var(--line); }
