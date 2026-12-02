@@ -138,6 +138,11 @@ h3 { font-size: 1.5rem; font-weight: 600; line-height: 1.2; letter-spacing: -0.0
 }
 .arrow-link svg { width: 18px; height: 18px; transition: transform 0.25s var(--ease); }
 .arrow-link:hover svg { transform: translate(2px, -2px); }
+/* Text links that are the next step get a 44 px tap area without moving
+   anything: an invisible layer around the link takes the tap. */
+.arrow-link, .crumbs a { position: relative; }
+.arrow-link::before, .crumbs a::before { content: ""; position: absolute; inset: -8px -4px; }
+.crumbs a::before { inset: -11px -4px; }
 
 /* ---------- Nav ---------- */
 .nav {
@@ -359,7 +364,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   .film { border-radius: 12px; }
   .film__controls { right: 8px; bottom: 8px; gap: 6px; }
   /* On a phone the film is small: icon-only buttons, the labels stay for screen readers. */
-  .film__btn { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+  .film__btn { width: 44px; min-height: 44px; padding: 0; justify-content: center; }
   .film__btn > span > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
@@ -558,7 +563,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .form__success p { color: var(--ink-dim); max-width: 40ch; }
 
 /* ---------- Case links (homepage cases and case pages) ---------- */
-.case__links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px 28px; }
+.case__links { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 16px 28px; } /* 16 px: stacked links' tap areas don't overlap */
 .case__body .case__links .arrow-link { margin-top: 0; }
 
 /* ---------- Subpages: header, text, facts, questions ---------- */
