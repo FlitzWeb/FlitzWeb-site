@@ -222,9 +222,11 @@
       const b = document.createElement("button");
       b.type = "button";
       b.setAttribute("aria-pressed", String(i === 0));
+      // The spaces are not drawn (the button is a grid) but make the visible text read
+      // "di 15 dec", the same as its aria-label, for screen readers and voice control.
       b.innerHTML =
-        '<span class="dp__dow"></span>' +
-        '<span class="dp__num">' + d.day + "</span>" +
+        '<span class="dp__dow"></span> ' +
+        '<span class="dp__num">' + d.day + "</span> " +
         '<span class="dp__mon"></span>';
       b.addEventListener("click", () => {
         $$("button", dayWrap).forEach((x) => x.setAttribute("aria-pressed", "false"));
