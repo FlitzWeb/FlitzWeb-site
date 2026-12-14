@@ -653,3 +653,6 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   html { scroll-behavior: auto; }
   * { transition-duration: 0.01ms !important; }
 }
+
+/* Eindhoven block on the homepage: a heading and two lines, no content under it */
+.section--tight .head { margin-bottom: 0; }

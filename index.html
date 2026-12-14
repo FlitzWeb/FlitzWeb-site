@@ -34,7 +34,10 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["Organization", "ProfessionalService"],
+        "@type": [
+          "Organization",
+          "ProfessionalService"
+        ],
         "@id": "https://flitzweb.nl/#organization",
         "name": "FlitzWeb",
         "url": "https://flitzweb.nl/",
@@ -47,15 +50,40 @@
         "telephone": "+31645713115",
         "description": "FlitzWeb ontwerpt en bouwt snelle websites voor ondernemers in Eindhoven en omgeving. Vaste prijs vooraf, live in dagen en goed vindbaar in Google.",
         "slogan": "Websites met de snelheid van een flits",
-        "address": { "@type": "PostalAddress", "addressLocality": "Eindhoven", "addressRegion": "Noord-Brabant", "addressCountry": "NL" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Eindhoven",
+          "addressRegion": "Noord-Brabant",
+          "addressCountry": "NL"
+        },
         "areaServed": [
-          { "@type": "City", "name": "Eindhoven" },
-          { "@type": "AdministrativeArea", "name": "Noord-Brabant" },
-          { "@type": "Country", "name": "Nederland" }
+          {
+            "@type": "City",
+            "name": "Eindhoven"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Noord-Brabant"
+          },
+          {
+            "@type": "Country",
+            "name": "Nederland"
+          }
         ],
         "priceRange": "€250 - €500",
         "openingHoursSpecification": [
-          { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "09:00", "closes": "20:00" }
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "09:00",
+            "closes": "20:00"
+          }
         ],
         "hasMap": "https://www.google.com/maps?cid=3369876373958222779",
         "sameAs": [
@@ -65,22 +93,54 @@
           "https://www.pinterest.com/flitzweb/",
           "https://www.facebook.com/profile.php?id=61596843114368"
         ],
-        "knowsLanguage": ["nl", "en"],
-        "knowsAbout": ["Webdesign", "Webontwikkeling", "Website laten maken", "SEO", "Google vindbaarheid", "Snelle websites", "Merkidentiteit"],
+        "knowsLanguage": [
+          "nl",
+          "en"
+        ],
+        "knowsAbout": [
+          "Webdesign",
+          "Webontwikkeling",
+          "Website laten maken",
+          "SEO",
+          "Google vindbaarheid",
+          "Snelle websites",
+          "Merkidentiteit"
+        ],
         "contactPoint": {
           "@type": "ContactPoint",
           "email": "info@flitzweb.nl",
           "telephone": "+31645713115",
           "contactType": "customer service",
-          "availableLanguage": ["nl", "en"]
+          "availableLanguage": [
+            "nl",
+            "en"
+          ]
         },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": "Diensten",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website ontwerpen en bouwen" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Vindbaar in Google (SEO)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Onderhoud en hosting" } }
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Website ontwerpen en bouwen"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Vindbaar in Google (SEO)"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Onderhoud en hosting"
+              }
+            }
           ]
         }
       },
@@ -91,7 +151,64 @@
         "name": "FlitzWeb",
         "description": "Snelle, scherpe websites voor lokale ondernemers.",
         "inLanguage": "nl-NL",
-        "publisher": { "@id": "https://flitzweb.nl/#organization" }
+        "publisher": {
+          "@id": "https://flitzweb.nl/#organization"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://flitzweb.nl/#vragen",
+        "inLanguage": "nl-NL",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Wat kost een website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Voorlopig €250 eenmalig in plaats van €500, exclusief btw. Onderhoud kost €30 per maand. De domeinnaam betaal je apart, meestal €10 tot €15 per jaar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Zijn de prijzen inclusief btw?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee. Alle prijzen op deze site zijn exclusief btw."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Hoe snel staat mijn site online?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In dagen, niet in weken. Je ziet eerst een versie op een eigen link. Als jij akkoord bent, zetten we hem live."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Moet ik zelf iets technisch doen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nee. Wij regelen het domein, de hosting en Google. Jij levert de inhoud, zoals je prijzen, je openingstijden en als je die hebt, foto's."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Werken jullie ook buiten Eindhoven?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. We zitten in Eindhoven en werken graag voor zaken in de stad en de plaatsen eromheen, zoals Veldhoven, Best, Son, Nuenen en Geldrop. Online werken we voor ondernemers door heel Nederland."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Kan ik eerst praten voordat ik beslis?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ja. Plan een gratis gesprek van 30 minuten, of stuur een bericht over je zaak. Wij vertellen wat we zouden bouwen en wat het kost. Daarna beslis jij."
+            }
+          }
+        ]
       }
     ]
   }
@@ -293,6 +410,19 @@
       </div>
     </section>
 
+    <!-- ================= Eindhoven ================= -->
+    <section class="section section--tight" id="eindhoven">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-en="Websites for businesses in Eindhoven.">Websites voor ondernemers in Eindhoven.</h2>
+          <div>
+            <p class="lede" data-en="We build websites for businesses all over Eindhoven: a döner shop in Winkelcentrum Woensel, a jeweller on the Kruisstraat and a driving school in Woensel-Noord. Based in Veldhoven, Best, Son, Nuenen or Geldrop? We'll build your site too, and you see everything on your phone first.">Wij bouwen websites voor zaken in heel Eindhoven: een döner zaak in Winkelcentrum Woensel, een juwelier aan de Kruisstraat en een rijschool in Woensel-Noord. Zit je in Veldhoven, Best, Son, Nuenen of Geldrop? Ook dan bouwen we je site, en je ziet alles eerst op je telefoon.</p>
+            <p class="lede" data-en="Read more about websites for <a href=&quot;/website-restaurant/&quot;>restaurants and takeaways</a>, <a href=&quot;/website-rijschool/&quot;>driving schools</a> and <a href=&quot;/website-winkel/&quot;>shops and jewellers</a>.">Lees meer over websites voor <a href="/website-restaurant/">restaurants en afhaal</a>, <a href="/website-rijschool/">rijscholen</a> en <a href="/website-winkel/">winkels en juweliers</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= Wat je krijgt ================= -->
     <section class="section" id="diensten">
       <div class="wrap">
@@ -395,6 +525,42 @@
               <p class="price__note" data-en="Need something bigger, like a webshop? Then you get a fixed quote upfront.">Iets groters nodig, zoals een webshop? Dan krijg je vooraf een vaste offerte.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Vragen ================= -->
+    <section class="section" id="vragen">
+      <div class="wrap">
+        <div class="head">
+          <h2 data-en="Questions.">Vragen.</h2>
+          <p class="lede" data-en="Answered briefly and honestly.">Kort en eerlijk beantwoord.</p>
+        </div>
+        <div class="faq">
+          <details>
+            <summary data-en="What does a website cost?">Wat kost een website?</summary>
+            <p data-en="For now €250 one-time instead of €500, excluding VAT. Maintenance is €30 a month. The domain name is paid separately, usually €10 to €15 a year.">Voorlopig €250 eenmalig in plaats van €500, exclusief btw. Onderhoud kost €30 per maand. De domeinnaam betaal je apart, meestal €10 tot €15 per jaar.</p>
+          </details>
+          <details>
+            <summary data-en="Are the prices including VAT?">Zijn de prijzen inclusief btw?</summary>
+            <p data-en="No. All prices on this site exclude VAT.">Nee. Alle prijzen op deze site zijn exclusief btw.</p>
+          </details>
+          <details>
+            <summary data-en="How fast is my site online?">Hoe snel staat mijn site online?</summary>
+            <p data-en="In days, not weeks. You first see a version on its own link. Once you're happy, we put it live.">In dagen, niet in weken. Je ziet eerst een versie op een eigen link. Als jij akkoord bent, zetten we hem live.</p>
+          </details>
+          <details>
+            <summary data-en="Do I need to do anything technical?">Moet ik zelf iets technisch doen?</summary>
+            <p data-en="No. We sort out the domain, the hosting and Google. You provide the content, like your prices, your opening hours and, if you have them, photos.">Nee. Wij regelen het domein, de hosting en Google. Jij levert de inhoud, zoals je prijzen, je openingstijden en als je die hebt, foto's.</p>
+          </details>
+          <details>
+            <summary data-en="Do you also work outside Eindhoven?">Werken jullie ook buiten Eindhoven?</summary>
+            <p data-en="Yes. We're based in Eindhoven and like working for businesses in the city and the towns around it, like Veldhoven, Best, Son, Nuenen and Geldrop. Online, we work for business owners across the Netherlands.">Ja. We zitten in Eindhoven en werken graag voor zaken in de stad en de plaatsen eromheen, zoals Veldhoven, Best, Son, Nuenen en Geldrop. Online werken we voor ondernemers door heel Nederland.</p>
+          </details>
+          <details>
+            <summary data-en="Can I talk first before I decide?">Kan ik eerst praten voordat ik beslis?</summary>
+            <p data-en="Yes. <a href=&quot;#gesprek&quot;>Book a free 30-minute call</a>, or send a message about your business. We tell you what we would build and what it costs. After that, you decide.">Ja. <a href="#gesprek">Plan een gratis gesprek</a> van 30 minuten, of stuur een bericht over je zaak. Wij vertellen wat we zouden bouwen en wat het kost. Daarna beslis jij.</p>
+          </details>
         </div>
       </div>
     </section>
