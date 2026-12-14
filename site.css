@@ -88,6 +88,8 @@ button, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--blue-lt); outline-offset: 3px; border-radius: 4px; }
 section[id] { scroll-margin-top: calc(var(--nav-h) + 8px); }
+/* "Plan een gesprek" buttons jump straight to the booking form */
+#gesprek { scroll-margin-top: calc(var(--nav-h) + 16px); }
 
 .wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
 .section { padding-block: var(--section); }
@@ -329,7 +331,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   .hero__sub { margin-top: 18px; }
   .hero__actions { margin-top: 28px; }
   /* The scroll cue lands under the browser's bottom bar here, and
-     "Bekijk het werk" right above it already goes to the same place */
+     "Of bekijk eerst het werk" right above it already goes to the same place */
   .hero__foot { display: none; }
 }
 
