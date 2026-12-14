@@ -13,11 +13,9 @@ boekingssysteem, gehost op Cloudflare Workers (`wrangler.jsonc`).
 - `favicon.*`, `apple-touch-icon.png`, `icon-*.png`, `maskable-512.png`,
   `site.webmanifest` — de faviconset uit de logokit.
 - `cloudflare/` — de Worker: serveert de site en de boekings-API.
-- `api/` — de oorspronkelijke Vercel-functies; `api/_lib/businessHours.js` wordt
-  nog door de Worker gebruikt:
-  - `availability.js` — vrije tijdslots ophalen (Google Calendar free/busy).
-  - `book.js` — een boeking maken + bevestigingsmails versturen.
-  - `_lib/` — gedeelde helpers (Google auth/calendar, e-mail via Resend, openingstijden).
+- `api/_lib/businessHours.js` — openingstijden en tijdslots voor de boekings-API;
+  de Worker importeert dit bestand. (De oude Vercel-functies zijn weg sinds
+  december 2026.)
 
 ## Lokaal draaien
 ```bash
@@ -25,8 +23,8 @@ npx wrangler dev   # de site + /api lokaal (boeken werkt alleen met de secrets)
 ```
 
 ## Omgevingsvariabelen
-Kopieer `.env.example` naar `.env.local` en vul in (zie Vercel project settings
-voor productie). Vereist voor het boekingssysteem:
+De instellingen voor het boekingssysteem staan in het Cloudflare-dashboard
+(Worker `flitzweb-site` → Settings → Variables), nooit in een bestand:
 - `GOOGLE_CLIENT_EMAIL`, `GOOGLE_PRIVATE_KEY`, `GOOGLE_CALENDAR_ID` — service
   account met schrijfrechten op de agenda.
 - `RESEND_API_KEY`, `BOOKING_FROM_EMAIL`, `BOOKING_OWNER_EMAIL` — bevestigings-

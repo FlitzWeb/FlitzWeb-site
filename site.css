@@ -46,7 +46,7 @@
   /* Form controls */
   --field: #0a1020;
 
-  /* Elevation under the case screenshots and the film */
+  /* Elevation under the case screenshots */
   --shadow-shot: 0 40px 80px -40px rgba(47, 91, 255, 0.35);
 
   /* Glow horizon */
@@ -88,6 +88,8 @@ button, input, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
 :focus-visible { outline: 2px solid var(--blue-lt); outline-offset: 3px; border-radius: 4px; }
 section[id] { scroll-margin-top: calc(var(--nav-h) + 8px); }
+/* "Plan een gesprek" buttons jump straight to the booking form */
+#gesprek { scroll-margin-top: calc(var(--nav-h) + 16px); }
 
 .wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
 .section { padding-block: var(--section); }
@@ -329,7 +331,7 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   .hero__sub { margin-top: 18px; }
   .hero__actions { margin-top: 28px; }
   /* The scroll cue lands under the browser's bottom bar here, and
-     "Bekijk het werk" right above it already goes to the same place */
+     "Of bekijk eerst het werk" right above it already goes to the same place */
   .hero__foot { display: none; }
 }
 
@@ -347,33 +349,6 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   .hero__sub     { animation: rise 0.9s var(--ease) 1s both; }
   .hero__actions { animation: rise 0.9s var(--ease) 1.15s both; }
   .hero__foot    { animation: fade 1.2s var(--ease) 1.7s both; }
-}
-
-/* ---------- Film ---------- */
-.film {
-  position: relative; border-radius: 16px; overflow: hidden;
-  border: 1px solid var(--line-strong); background: var(--bg);
-  box-shadow: var(--shadow-shot);
-}
-.film__video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; cursor: pointer; }
-.film__controls { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 8px; }
-.film__btn {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px;
-  font-size: 0.875rem; font-weight: 600; color: var(--ink); cursor: pointer;
-  background: rgba(6, 9, 19, 0.72); border: 1px solid var(--line-strong);
-  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
-  transition: background-color 0.2s var(--ease);
-}
-.film__btn:hover { background: rgba(6, 9, 19, 0.92); }
-.film__btn > span { display: inline-flex; align-items: center; gap: 8px; }
-.film__btn > span[hidden] { display: none; }
-.film__btn svg { width: 16px; height: 16px; flex: none; }
-@media (max-width: 560px) {
-  .film { border-radius: 12px; }
-  .film__controls { right: 8px; bottom: 8px; gap: 6px; }
-  /* On a phone the film is small: icon-only buttons, the labels stay for screen readers. */
-  .film__btn { width: 44px; min-height: 44px; padding: 0; justify-content: center; }
-  .film__btn > span > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 
 /* ---------- Werk ---------- */
@@ -664,23 +639,6 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
 .foot a { display: inline-block; padding-block: 6px; }
 .foot a:hover { color: var(--ink); }
 
-/* Glass reveal (signoff-glass.js): the bolt forms in glass on the Z, then "flit" and "web" wipe out of
-   it and the line below fades in. Without the script none of these states is ever set. */
-.signoff__glass { position: absolute; pointer-events: none; mix-blend-mode: lighten; transition: opacity 0.35s ease; }
-.signoff[data-glass] .signoff__inner .logo svg {
-  transition: clip-path 0.8s var(--ease), opacity 0.45s var(--ease);
-}
-.signoff[data-glass="wait"] .signoff__inner .logo svg,
-.signoff[data-glass="letters"] .signoff__inner .logo svg { --bolt: transparent; }
-.signoff[data-glass="wait"] .signoff__inner .logo svg {
-  opacity: 0;
-  clip-path: inset(-20% var(--glass-r, 50%) -20% var(--glass-l, 50%));
-}
-.signoff[data-glass="letters"] .signoff__inner .logo svg,
-.signoff[data-glass="done"] .signoff__inner .logo svg { clip-path: inset(-20% 0 -20% 0); }
-.signoff[data-glass] .signoff__inner p { transition: opacity 0.7s var(--ease) 0.35s, transform 0.7s var(--ease) 0.35s; }
-.signoff[data-glass="wait"] .signoff__inner p { opacity: 0; transform: translateY(10px); }
-
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .signoff .horizon {
@@ -695,3 +653,6 @@ html[lang="en"] .hero h1 { max-width: 18ch; }
   html { scroll-behavior: auto; }
   * { transition-duration: 0.01ms !important; }
 }
+
+/* Eindhoven block on the homepage: a heading and two lines, no content under it */
+.section--tight .head { margin-bottom: 0; }
